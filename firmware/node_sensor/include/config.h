@@ -38,3 +38,8 @@ const uint8_t LED_TABLE[3][2] = { {1, 0}, {0, 1}, {1, 1} };
 #define H_DANGER     70.0f
 #define FAN_ON_TEMP  30.0f
 #define FAN_OFF_TEMP 29.0f   // hysteresis
+
+
+
+#define AP_SSID "RoomMonitor-S3"
+#define AP_PASS "12345678"
